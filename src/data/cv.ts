@@ -5,6 +5,7 @@ export const profile = {
   phone: "0977 687 0122",
   phoneHref: "tel:+639776870122",
   email: "abegailsinaonpancho@gmail.com",
+  universityEmail: "aspancho@up.edu.ph",
   address: "Brgy. Lapayon, Leganes, Iloilo 5003",
   summary:
     "Highly organized and detail-oriented professional with 5+ years of experience in IT support, web and digital management, project coordination, and client-facing environments. Experienced in supporting cross-functional teams, managing workflows and documentation, coordinating stakeholders, and maintaining project timelines using Monday.com, Asana, Jira, and HubSpot. Skilled in troubleshooting, website management, SEO, analytics, and administrative support. Brings a structured, proactive, and solutions-oriented approach to fast-paced work environments.",

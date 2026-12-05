@@ -243,7 +243,14 @@ function Index() {
 
       <footer className="mt-8 border-t-4 border-forest bg-primary text-primary-foreground">
         <div className="mx-auto max-w-5xl px-6 py-8 text-center text-sm text-primary-foreground/80">
-          {profile.name} · College of Arts and Sciences, University of the Philippines Manila
+          <p>{profile.name} · College of Arts and Sciences, University of the Philippines Manila</p>
+          <a
+            href={`mailto:${profile.universityEmail}`}
+            className="mt-2 inline-flex items-center gap-2 break-all transition-colors hover:text-primary-foreground"
+          >
+            <Mail className="size-4 shrink-0" aria-hidden />
+            {profile.universityEmail}
+          </a>
         </div>
       </footer>
     </div>
