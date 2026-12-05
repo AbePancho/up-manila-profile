@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All CV text lives in `src/data/cv.ts`; `src/routes/index.tsx` only renders it. Why: content edits never touch layout.
+- Brand colors are tokens in `src/styles.css` (`--primary` maroon, `--forest` green, taken from the CAS seal). Why: one place to restyle.
