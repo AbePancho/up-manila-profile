@@ -1,5 +1,6 @@
 {
   "name": "tanstack_start_ts",
+  "homepage": "https://abepancho.github.io/up-manila-profile/",
   "private": true,
   "sideEffects": false,
   "type": "module",
@@ -11,7 +12,9 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "predeploy": "npm run deploy",
+    "deploy": "gh-pages -d dist"
   },
   "overrides": {
     "rolldown": "1.2.1",
